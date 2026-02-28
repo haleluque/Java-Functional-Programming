@@ -2,7 +2,7 @@ package programming;
 
 import java.util.List;
 
-public class FP01Functional {
+public class LambdaStreamExamples {
 
 	public static void main(String[] args) {
 		var numbers = List.of(1, 2, 3, 4, 5, 6, 7, 15, 25, 22, 40);
