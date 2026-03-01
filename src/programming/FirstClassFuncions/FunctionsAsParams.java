@@ -1,4 +1,4 @@
-package programming;
+package programming.FirstClassFuncions;
 
 public class FunctionsAsParams {
     public static void main(String[] args) {

@@ -1,4 +1,4 @@
-package programming;
+package programming.FirstClassFuncions;
 
 import java.util.function.BiFunction;
 import java.util.function.Function;

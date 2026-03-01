@@ -1,4 +1,4 @@
-package programming;
+package programming.Streams;
 
 import java.util.List;
 
