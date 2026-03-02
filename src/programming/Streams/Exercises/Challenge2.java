@@ -62,7 +62,6 @@ public class Challenge2 {
     );
     
     public static List<String> filterAndTransform(List<Integer> numbers) {
-        // Your code goes here
         Predicate<Integer> DIVISIBLE_BY_3 = num -> num % 3 == 0;
         return numbers
         .stream()
